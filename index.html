@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabor no Detalhe — Massas italianas artesanais · Chef Pollyanna Sobral Serrano</title>
+<meta name="description" content="Massas italianas artesanais, nhoques e molhos sem conservantes, feitos à mão pela Chef Pollyanna Sobral Serrano. Cardápio, encomendas, receitas e cursos.">
+<meta name="theme-color" content="#120D0A">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/post-3-Cr8KhPXOhFH.webp">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#loja">Pular para a loja</a>
+
+<header class="topbar" id="topo">
+  <a href="#topo" class="brand" aria-label="Sabor no Detalhe — início">
+    <span class="brand-logo" data-logo></span>
+    <span class="brand-text"><strong>Sabor no Detalhe</strong><small>Chef Pollyanna Sobral Serrano</small></span>
+  </a>
+  <nav class="mainnav" aria-label="Principal">
+    <a href="#loja">Loja</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#receitas">Receitas</a>
+    <a href="#cursos">Cursos</a>
+    <a href="#chef">A Chef</a>
+    <a href="#instagram">Instagram</a>
+  </nav>
+  <button class="cart-btn" type="button" data-open-cart aria-label="Abrir carrinho">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2 M9 20a1 1 0 1 0 0-.01 M18 20a1 1 0 1 0 0-.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="cart-count" data-cart-count>0</span>
+  </button>
+</header>
+
+<main>
+<!-- 1. HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-bg" data-parallax="0.25">
+    <img src="assets/img/post-3-Cr8KhPXOhFH.webp" alt="Ravioli artesanal coberto com molho de tomate brilhante e cebolinha" width="640" height="640" fetchpriority="high">
+  </div>
+  <div class="hero-burst" aria-hidden="true" data-burst></div>
+  <div class="hero-inner">
+    <p class="eyebrow">Massas italianas artesanais · sem conservantes</p>
+    <h1 id="hero-title">A arte da massa fresca,<br><em>feita à mão</em> em cada detalhe.</h1>
+    <p class="lead">Nhoques, raviolis e massas longas moldados pela <strong>Chef Pollyanna Sobral Serrano</strong>, com molhos caseiros que chegam à sua mesa como na nonna.</p>
+    <div class="hero-ctas">
+      <a href="#loja" class="btn btn-primary">Pedir Massas Frescas</a>
+      <a href="#receitas" class="btn btn-ghost">Explorar Receitas</a>
+    </div>
+    <ul class="hero-badges">
+      <li>Sem conservantes</li>
+      <li>Cores 100% naturais</li>
+      <li>Produção semanal</li>
+    </ul>
+  </div>
+  <a href="#loja" class="scroll-cue" aria-label="Rolar para a loja"><span></span></a>
+</section>
+
+<!-- faixa -->
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon-track">
+    <span>Tagliatelle</span><span>✦</span><span>Ravioli</span><span>✦</span><span>Nhoque</span><span>✦</span><span>Pappardelle</span><span>✦</span><span>Pesto</span><span>✦</span><span>Sugo</span><span>✦</span><span>Tricolore</span><span>✦</span>
+    <span>Tagliatelle</span><span>✦</span><span>Ravioli</span><span>✦</span><span>Nhoque</span><span>✦</span><span>Pappardelle</span><span>✦</span><span>Pesto</span><span>✦</span><span>Sugo</span><span>✦</span><span>Tricolore</span><span>✦</span>
+  </div>
+</div>
+
+<!-- 2. LOJA -->
+<section class="sec light" id="loja" aria-labelledby="loja-title">
+  <div class="sec-head">
+    <p class="eyebrow red">Loja & Encomendas</p>
+    <h2 id="loja-title">Escolha sua massa. <em>A gente faz no detalhe.</em></h2>
+    <p class="pending-note" data-pending-note hidden>Preços e pesos são ilustrativos — <strong>a confirmar pela Chef</strong>.</p>
+  </div>
+  <div class="filters" role="tablist" aria-label="Categorias">
+    <button role="tab" aria-selected="true" data-filter="todas">Todas</button>
+    <button role="tab" aria-selected="false" data-filter="longas">Massas Longas</button>
+    <button role="tab" aria-selected="false" data-filter="curtas">Massas Curtas & Nhoques</button>
+    <button role="tab" aria-selected="false" data-filter="recheadas">Massas Recheadas</button>
+    <button role="tab" aria-selected="false" data-filter="molhos">Molhos Artesanais</button>
+    <button role="tab" aria-selected="false" data-filter="kits">Kits Experiência</button>
+  </div>
+  <div class="grid products" data-products></div>
+</section>
+
+<!-- 2.1 CARDÁPIO -->
+<section class="sec menu-sec" id="cardapio" aria-labelledby="cardapio-title">
+  <div class="menu-paper">
+    <div class="menu-head">
+      <span class="brand-logo lg" data-logo></span>
+      <p class="eyebrow red">Cardápio</p>
+      <h2 id="cardapio-title">Trattoria em casa</h2>
+      <p class="menu-sub">Produção artesanal semanal · pedidos pelo WhatsApp</p>
+      <div class="menu-actions">
+        <button class="btn btn-small" type="button" data-print>Imprimir / salvar PDF</button>
+      </div>
+    </div>
+    <div class="menu-cols" data-menu></div>
+    <p class="menu-legend"><span class="tag v">V</span> vegetariano &nbsp; <span class="tag sl">SL</span> sem lactose &nbsp; <span class="tag p">🌶</span> picante &nbsp;·&nbsp; <span class="dot pe"></span> pronta-entrega &nbsp; <span class="dot se"></span> sob encomenda</p>
+  </div>
+</section>
+
+<!-- 3. RECEITAS -->
+<section class="sec light" id="receitas" aria-labelledby="receitas-title">
+  <div class="sec-head">
+    <p class="eyebrow green">Receitas da Chef</p>
+    <h2 id="receitas-title">Do pacote ao prato <em>em minutos</em></h2>
+  </div>
+  <div class="recipe-tabs" role="tablist" aria-label="Receitas" data-recipe-tabs></div>
+  <article class="recipe" data-recipe aria-live="polite"></article>
+</section>
+
+<!-- 4. CURSOS -->
+<section class="sec dark" id="cursos" aria-labelledby="cursos-title">
+  <div class="sec-head">
+    <p class="eyebrow gold">Cursos</p>
+    <h2 id="cursos-title">Ponha as <em>mãos na massa</em> com a Chef</h2>
+    <p class="sec-lead">Turmas pequenas, presenciais e online, do zero às massas recheadas e coloridas.</p>
+  </div>
+  <div class="grid courses" data-courses></div>
+  <div class="testimonials">
+    <p class="eyebrow gold">Alunos & clientes</p>
+    <p class="placeholder-box">Espaço reservado para depoimentos reais de alunos e clientes — <strong>enviar textos e fotos autorizados</strong>.</p>
+  </div>
+</section>
+
+<!-- CHEF -->
+<section class="sec chef" id="chef" aria-labelledby="chef-title">
+  <figure class="chef-photo">
+    <img src="assets/img/post-10-Cn_9cSCOvCS.webp" alt="Chef Pollyanna Sobral Serrano sorrindo, segurando uma embalagem de nhoques artesanais" width="640" height="640" loading="lazy">
+    <figcaption>“Acreditar é a metade do caminho.”</figcaption>
+  </figure>
+  <div class="chef-text">
+    <p class="eyebrow red">A Chef</p>
+    <h2 id="chef-title">Pollyanna Sobral Serrano</h2>
+    <p class="chef-role">Chef pastaia · fundadora da Sabor no Detalhe</p>
+    <p>Cada massa nasce da farinha, dos ovos e do tempo certo de descanso. Na Sabor no Detalhe, a Chef Polly transforma ingredientes simples em <strong>massas italianas artesanais, nhoques e molhos sem conservantes</strong> — porque a arte também pode ser alimento.</p>
+    <ul class="chef-facts">
+      <li><strong>Sem conservantes</strong><span>massas e molhos feitos para consumo fresco</span></li>
+      <li><strong>Cores naturais</strong><span>espinafre, beterraba, cenoura e açafrão</span></li>
+      <li><strong>Feito à mão</strong><span>cortes, recheios e dobras artesanais</span></li>
+    </ul>
+    <a class="btn btn-primary" href="https://www.instagram.com/pollyannaserrano/" target="_blank" rel="noopener">Siga a Chef @pollyannaserrano</a>
+  </div>
+</section>
+
+<!-- 5. INSTAGRAM -->
+<section class="sec dark ig" id="instagram" aria-labelledby="ig-title">
+  <div class="sec-head">
+    <p class="eyebrow gold">@sabor_no_detalhe</p>
+    <h2 id="ig-title">Bastidores, <em>reels</em> e receitinhas</h2>
+  </div>
+  <div class="ig-grid" data-ig></div>
+  <div class="center">
+    <a class="btn btn-ig" href="https://www.instagram.com/sabor_no_detalhe/" target="_blank" rel="noopener">Siga @sabor_no_detalhe no Instagram para receitas diárias e bastidores</a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <span class="brand-logo lg" data-logo></span>
+  <p><strong>Sabor no Detalhe</strong> · Massas italianas artesanais<br>Chef Pollyanna Sobral Serrano</p>
+  <p class="foot-links">
+    <a href="https://www.instagram.com/sabor_no_detalhe/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="#" data-wa-link>WhatsApp</a> ·
+    <a href="#cardapio">Cardápio</a>
+  </p>
+  <p class="small">Fotos: perfil @sabor_no_detalhe. © <span data-year></span> Sabor no Detalhe.</p>
+</footer>
+
+<!-- barra inferior mobile -->
+<nav class="bottombar" aria-label="Atalhos">
+  <a href="#loja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16l-1 11H5z M8 9V7a4 4 0 0 1 8 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Loja</a>
+  <a href="#receitas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Receitas</a>
+  <button type="button" data-open-cart class="bb-cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="cart-count" data-cart-count>0</span>Pedido</button>
+  <a href="#cursos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z M6 11v5c3 2 9 2 12 0v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Cursos</a>
+  <a href="#instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg>Insta</a>
+</nav>
+
+<!-- carrinho -->
+<div class="drawer-backdrop" data-close-cart hidden></div>
+<aside class="drawer" aria-label="Seu pedido" aria-hidden="true" data-drawer>
+  <div class="drawer-head">
+    <h3>Seu pedido</h3>
+    <button type="button" class="x" data-close-cart aria-label="Fechar carrinho">×</button>
+  </div>
+  <ul class="cart-items" data-cart-items></ul>
+  <div class="cart-empty" data-cart-empty>
+    <p>Seu carrinho está vazio.</p>
+    <a href="#loja" class="btn btn-small" data-close-cart>Ver massas</a>
+  </div>
+  <div class="cart-foot" data-cart-foot>
+    <fieldset class="delivery">
+      <legend>Entrega</legend>
+      <label><input type="radio" name="entrega" value="retirada" checked> Retirar com a Chef <span>grátis</span></label>
+      <label><input type="radio" name="entrega" value="local"> Entrega na região <span data-fee-label></span></label>
+    </fieldset>
+    <dl class="totals">
+      <div><dt>Subtotal</dt><dd data-subtotal>R$ 0,00</dd></div>
+      <div><dt>Entrega</dt><dd data-fee>R$ 0,00</dd></div>
+      <div class="grand"><dt>Total</dt><dd data-total>R$ 0,00</dd></div>
+    </dl>
+    <a class="btn btn-primary block" data-checkout href="#" target="_blank" rel="noopener">Finalizar pelo WhatsApp</a>
+    <p class="small muted">Você confirma o pedido e a data de retirada/entrega direto com a Chef.</p>
+  </div>
+</aside>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
