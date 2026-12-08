@@ -1,5 +1,5 @@
 /* =========================================================
-   Sabor no Detalhe — Chef Pollyanna Sobral Serrano
+   Sabor no Detalhe — Chef Polly Serrano
    ---------------------------------------------------------
    CONFIGURAÇÃO — troque os itens marcados como PENDENTE
    ========================================================= */
